@@ -1,0 +1,44 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2024-2026 MEB Preheat T-CAN485 Contributors
+Based on meb-preheat by Fredrik Gustafsson
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+---
+
+ADDITIONAL TERMS:
+
+This software is a derivative work based on the meb-preheat project
+by Fredrik Gustafsson (https://github.com/jagheterfredrik/meb-preheat).
+
+DISCLAIMER:
+This software modifies vehicle behavior and is provided AS-IS without
+any warranty. Use at your own risk. The authors are not responsible for:
+- Any damage to your vehicle
+- Voided warranties
+- Safety issues arising from use
+- Any other consequences of using this software
+
+By using this software, you acknowledge that:
+- You understand automotive CAN bus systems
+- You accept full responsibility for modifications
+- You have read and understood all documentation
+- You will test thoroughly before relying on this system
+
+HARDWARE:
+This software is designed for the LILYGO T-CAN485 board.
+Hardware specifications and documentation available at:
+https://github.com/Xinyuan-LilyGO/T-CAN485
